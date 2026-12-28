@@ -1,0 +1,24 @@
+# Secrets and local config
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python build and cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs and generated pipeline output
+logs/
+*.log
+output/
+
+# Personal build journal (local only, not for GitHub)
+SOC Incident Agent - Build Journal.docx
+~$*.docx
+
+# macOS
+.DS_Store

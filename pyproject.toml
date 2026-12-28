@@ -1,0 +1,13 @@
+[project]
+name = "soc-incident-agent"
+version = "0.1.0"
+description = "Real-time SOC alert triage with Kafka, an AutoGen agent on a local Ollama model, and deterministic guardrails"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Austin Jackson" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

@@ -1,0 +1,9 @@
+# Data validation for security events and agent decisions
+pydantic>=2.5,<3
+
+# AI agent framework (AutoGen) and the local Ollama model client
+autogen-agentchat>=0.7,<0.8
+autogen-ext[ollama]>=0.7,<0.8
+
+# Kafka client for the producer and consumer
+kafka-python>=2.0.2,<4
